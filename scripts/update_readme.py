@@ -492,18 +492,18 @@ def build_readme(data: dict) -> tuple[str, int]:
     activity_md = "\n".join(activity_lines)
 
     typing_lines = urllib.parse.quote(
-        "Full-Stack+Web+&+Systems+Developer;"
-        "Network+Security+&+DNS+Firewall+Builder;"
-        "Embedded+Firmware+&+Android+Enthusiast;"
-        "Building+Fast,+Zero-Dependency+Open-Source+Tools",
-        safe=";+",
+        "Dedicated+GNU%2FLinux+Enthusiast+%F0%9F%90%A7;"
+        "Full-Stack+Web+%26+Systems+Developer;"
+        "Network+Security+%26+DNS+Firewall+Builder;"
+        "Embedded+Firmware+%26+Open-Source+Creator",
+        safe=";+%",
     )
 
     readme = f"""<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:6366f1,100:10b981&height=185&section=header&text=Ruhul%20Amin%20Bokshi&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20%E2%80%A2%20Systems%20%26%20Security%20%E2%80%A2%20Embedded%20Firmware&descAlignY=58&descSize=16" alt="Ruhul Amin Bokshi Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:6366f1,100:10b981&height=185&section=header&text=Ruhul%20Amin%20Bokshi&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=%F0%9F%92%BB%2B%E2%98%95%3D%3C%2F%3E%20%E2%80%A2%20Dedicated%20GNU%2FLinux%20Enthusiast%20%E2%80%A2%20Systems%20%26%20Web&descAlignY=58&descSize=16" alt="Ruhul Amin Bokshi Banner" />
 </p>
 
-# Hi... I'm Ruhul Amin Bokshi <img src="https://user-images.githubusercontent.com/72663882/171687151-bb31c996-c9d2-49c8-b593-734946893b23.gif" alt="waving hand" width="38" />
+# Hi... I'm Ruhul Amin Bokshi (`روحول أمين بوكشي`) <img src="https://user-images.githubusercontent.com/72663882/171687151-bb31c996-c9d2-49c8-b593-734946893b23.gif" alt="waving hand" width="38" />
 
 <p align="left">
   <a href="https://github.com/{USERNAME}">
@@ -511,25 +511,34 @@ def build_readme(data: dict) -> tuple[str, int]:
   </a>
 </p>
 
-A **Full-Stack & Systems Developer** based in **Bangladesh** passionate about building **high-performance network & security software**, **custom embedded router/Android firmware**, and **responsive, accessible web applications**.
+> **💻+☕=`</>`**  
+> **Dedicated GNU/Linux enthusiast with a little coding experience.**  
+> **Committed with [@anila_ruhi_](https://www.instagram.com/anila_ruhi_/) 🤍✨**
 
 {current_line}
-- 🤝 Open to project collaborations, security research, and open-source contributions <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" alt="Handshake" width="22" height="22" align="center" />
+- 🐧 Based in **Bangladesh** · Building fast GNU/Linux, network security, embedded firmware, and web tools
+- 🤝 Open to project collaborations & open-source contributions <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" alt="Handshake" width="22" height="22" align="center" />
 - ⚡ **Self-Updating Profile:** Projects, codebase metrics, and activity below refresh **automatically every 6 hours** via GitHub Actions.
-- 📫 **Reach me through:**
+- 📫 **Connect with me:**
 
 <p align="left">
   <a href="https://{USERNAME}.github.io/portfolio/" title="Portfolio Website">
     <img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" height="30" />
   </a>
-  <a href="mailto:bokshiruhulamin@gmail.com" title="Email">
-    <img alt="Email" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="30" />
+  <a href="https://www.instagram.com/ruhuillaaah_/" title="Instagram @ruhuillaaah_">
+    <img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" height="30" />
   </a>
-  <a href="https://www.facebook.com/Ruhuillaaah" title="Facebook">
+  <a href="https://www.threads.com/@ruhuillaaah_" title="Threads @ruhuillaaah_">
+    <img alt="Threads" src="https://img.shields.io/badge/Threads-000000?style=for-the-badge&logo=threads&logoColor=white" height="30" />
+  </a>
+  <a href="https://t.me/Catisbusy" title="Telegram @Catisbusy">
+    <img alt="Telegram" src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" height="30" />
+  </a>
+  <a href="https://www.facebook.com/61592094085487" title="Facebook">
     <img alt="Facebook" src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" height="30" />
   </a>
-  <a href="https://github.com/{USERNAME}?tab=repositories" title="Repositories">
-    <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="30" />
+  <a href="mailto:bokshiruhulamin@gmail.com" title="Email">
+    <img alt="Email" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="30" />
   </a>
   <img alt="Auto Updated" src="https://img.shields.io/github/actions/workflow/status/{USERNAME}/{USERNAME}/update-readme.yml?style=for-the-badge&logo=githubactions&logoColor=white&label=Auto-Sync" height="30" />
 </p>
@@ -556,7 +565,7 @@ A **Full-Stack & Systems Developer** based in **Bangladesh** passionate about bu
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=go,py,c,js,ts,html,css,sass,tailwind,react,nodejs,express,postgres,docker,linux,git,github,androidstudio,bash,vscode,postman&perline=11" alt="Skills & Tools" />
+    <img src="https://skillicons.dev/icons?i=linux,bash,go,py,c,cpp,js,ts,html,css,sass,tailwind,react,nodejs,express,postgres,docker,git,github,androidstudio,vscode,postman&perline=11" alt="Skills & Tools" />
   </a>
 </p>
 
