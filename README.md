@@ -1,6 +1,4 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:6366f1,100:10b981&height=185&section=header&text=Ruhul%20Amin%20Bokshi&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=%F0%9F%92%BB%2B%E2%98%95%3D%3C%2F%3E%20%E2%80%A2%20Dedicated%20GNU%2FLinux%20Enthusiast%20%E2%80%A2%20Systems%20%26%20Web&descAlignY=58&descSize=16" alt="Ruhul Amin Bokshi Banner" />
-</p>
 
 # Hi... I'm Ruhul Amin Bokshi (`روحول أمين بوكشي`) <img src="https://user-images.githubusercontent.com/72663882/171687151-bb31c996-c9d2-49c8-b593-734946893b23.gif" alt="waving hand" width="38" />
 
