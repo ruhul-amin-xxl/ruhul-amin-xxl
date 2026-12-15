@@ -99,6 +99,8 @@
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Satellite%20Antenna.png" alt="Activity" width="28" height="28" /> Latest Public Activity
 
 <!-- START_ACTIVITY -->
+- ⚡ Pushed updates to **[`pexels-video-downloader`](https://github.com/ruhul-amin-xxl/pexels-video-downloader)** · _2026-12-14_
+- 🚀 Published release **[`v2.1.0`](https://github.com/ruhul-amin-xxl/pexels-video-downloader/releases/tag/v2.1.0)** on **[`pexels-video-downloader`](https://github.com/ruhul-amin-xxl/pexels-video-downloader)** · _2026-12-14_
 - ⭐ Starred **[`XploitAsh/Lfi-Tornado-Burp-ext`](https://github.com/XploitAsh/Lfi-Tornado-Burp-ext)** · _2026-12-13_
 - ⭐ Starred **[`six2dez/wahh_extras`](https://github.com/six2dez/wahh_extras)** · _2026-12-09_
 - ⭐ Starred **[`horsicq/DIE-engine`](https://github.com/horsicq/DIE-engine)** · _2026-12-09_
