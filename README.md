@@ -49,8 +49,8 @@
 <!-- START_FEATURED -->
 | Flagship Engineering | Systems & Tooling |
 | :--- | :--- |
-| ### 🔹 [Wifi_Hack](https://github.com/ruhul-amin-xxl/Wifi_Hack)<br/>WPS Attack Tool  A Python-based security tool for testing WPS-enabled Wi-Fi networks. Supports Pixie Dust attacks...<br/><br/>`Python` · ⭐ 3 · _Updated 2026-12-15_ | ### 🔹 [customwifi-tenda-f6](https://github.com/ruhul-amin-xxl/customwifi-tenda-f6)<br/>CustomWiFi — Hardware-verified 748 KiB custom firmware & Android companion app for Tenda F6 (RTL8196E + RTL8192ER, 1 MiB...<br/><br/>`Kotlin` · _Updated 2026-12-15_ |
-| ### 🔹 [creator-forge-skills](https://github.com/ruhul-amin-xxl/creator-forge-skills)<br/>Agent skills for faceless gaming YouTube creators — verdict-first Shorts, retention-first long videos, honest claims...<br/><br/>`Shell` · _Updated 2026-12-15_ | ### 🔹 [sceneforge](https://github.com/ruhul-amin-xxl/sceneforge)<br/>Sentence-synced explainer videos in pure Python — 9 styles (Vox, stickman, neon, newspaper, gradient-pop, neon-pop…)...<br/><br/>`Python` · _Updated 2026-12-15_ |
+| ### 🔹 [Wifi_Hack](https://github.com/ruhul-amin-xxl/Wifi_Hack)<br/>WPS Attack Tool  A Python-based security tool for testing WPS-enabled Wi-Fi networks. Supports Pixie Dust attacks...<br/><br/>`Python` · ⭐ 3 · _Updated 2026-12-15_ | ### 🔹 [customwifi-tenda-f6](https://github.com/ruhul-amin-xxl/customwifi-tenda-f6)<br/>CustomWiFi — Hardware-verified 748 KiB custom firmware & Android companion app for Tenda F6 (RTL8196E + RTL8192ER, 1 MiB...<br/><br/>`Kotlin` · _Updated 2026-12-16_ |
+| ### 🔹 [sceneforge](https://github.com/ruhul-amin-xxl/sceneforge)<br/>Sentence-synced explainer videos in pure Python — 9 styles (Vox, stickman, neon, newspaper, gradient-pop, neon-pop…)...<br/><br/>`Python` · _Updated 2026-12-16_ | ### 🔹 [creator-forge-skills](https://github.com/ruhul-amin-xxl/creator-forge-skills)<br/>Agent skills for faceless gaming YouTube creators — verdict-first Shorts, retention-first long videos, honest claims...<br/><br/>`Shell` · _Updated 2026-12-15_ |
 <!-- END_FEATURED -->
 
 ---
@@ -60,9 +60,9 @@
 <!-- START_PROJECTS -->
 | # | Project | Stack | Description | Updated |
 | :---: | :--- | :---: | :--- | :---: |
-| 1 | **[`customwifi-tenda-f6`](https://github.com/ruhul-amin-xxl/customwifi-tenda-f6)** | `Kotlin` | CustomWiFi — Hardware-verified 748 KiB custom firmware & Android companion app for Tenda F6 (RTL8196E + RTL8192ER, 1 MiB... | `2026-12-15` |
-| 2 | **[`creator-forge-skills`](https://github.com/ruhul-amin-xxl/creator-forge-skills)** | `Shell` | Agent skills for faceless gaming YouTube creators — verdict-first Shorts, retention-first long videos, honest claims... | `2026-12-15` |
-| 3 | **[`sceneforge`](https://github.com/ruhul-amin-xxl/sceneforge)** | `Python` | Sentence-synced explainer videos in pure Python — 9 styles (Vox, stickman, neon, newspaper, gradient-pop, neon-pop…)... | `2026-12-15` |
+| 1 | **[`customwifi-tenda-f6`](https://github.com/ruhul-amin-xxl/customwifi-tenda-f6)** | `Kotlin` | CustomWiFi — Hardware-verified 748 KiB custom firmware & Android companion app for Tenda F6 (RTL8196E + RTL8192ER, 1 MiB... | `2026-12-16` |
+| 2 | **[`sceneforge`](https://github.com/ruhul-amin-xxl/sceneforge)** | `Python` | Sentence-synced explainer videos in pure Python — 9 styles (Vox, stickman, neon, newspaper, gradient-pop, neon-pop…)... | `2026-12-16` |
+| 3 | **[`creator-forge-skills`](https://github.com/ruhul-amin-xxl/creator-forge-skills)** | `Shell` | Agent skills for faceless gaming YouTube creators — verdict-first Shorts, retention-first long videos, honest claims... | `2026-12-15` |
 | 4 | **[`pexels-video-downloader`](https://github.com/ruhul-amin-xxl/pexels-video-downloader)** | `Python` | Fast, resumable CLI to bulk-download Pexels stock videos by keyword. 4K/Full HD/HD/Max quality, never downloads a video... | `2026-12-15` |
 | 5 | **[`Wifi_Hack`](https://github.com/ruhul-amin-xxl/Wifi_Hack)** ⭐ `3` | `Python` | WPS Attack Tool  A Python-based security tool for testing WPS-enabled Wi-Fi networks. Supports Pixie Dust attacks... | `2026-12-15` |
 | 6 | **[`shielddns`](https://github.com/ruhul-amin-xxl/shielddns)** | `Go` | Zero-dependency single-binary DNS Ad Blocker, Privacy Shield & Real-Time Threat Firewall in pure Go (DoH/DoT, CNAME... | `2026-12-13` |
@@ -101,6 +101,9 @@
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Satellite%20Antenna.png" alt="Activity" width="28" height="28" /> Latest Public Activity
 
 <!-- START_ACTIVITY -->
+- ⚡ Pushed updates to **[`OWASP-Hunting`](https://github.com/ruhul-amin-xxl/OWASP-Hunting)** · _2026-12-15_
+- ⚡ Pushed updates to **[`Wifi_Hack`](https://github.com/ruhul-amin-xxl/Wifi_Hack)** · _2026-12-15_
+- 🚀 Published release **[`v3.0.0`](https://github.com/ruhul-amin-xxl/sceneforge/releases/tag/v3.0.0)** on **[`sceneforge`](https://github.com/ruhul-amin-xxl/sceneforge)** · _2026-12-16_
 - 🚀 Published release **[`v1.4.0`](https://github.com/ruhul-amin-xxl/customwifi-tenda-f6/releases/tag/v1.4.0)** on **[`customwifi-tenda-f6`](https://github.com/ruhul-amin-xxl/customwifi-tenda-f6)** · _2026-12-15_
 - ⚡ Pushed updates to **[`pexels-video-downloader`](https://github.com/ruhul-amin-xxl/pexels-video-downloader)** · _2026-12-14_
 <!-- END_ACTIVITY -->
