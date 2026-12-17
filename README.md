@@ -14,7 +14,7 @@
 > **Dedicated GNU/Linux enthusiast with a little coding experience.**  
 > **Committed with [@anila_ruhi_](https://www.instagram.com/anila_ruhi_/) 🤍✨**
 
-- 🔭 **Currently working on:** [**shielddns**](https://github.com/ruhul-amin-xxl/shielddns) — _Zero-dependency single-binary DNS Ad Blocker, Privacy Shield & Real-Time Threat Firewall in pure Go (DoH/DoT, CNAME..._
+- 🔭 **Currently working on:** [**shielddns**](https://github.com/ruhul-amin-xxl/shielddns) — _Fast DNS ad-blocker with 425k+ auto-updating rules, Android/Windows/Linux/macOS, whole-home blocking. Zero-dependency..._
 - 🐧 Based in **Bangladesh** · Building fast GNU/Linux, network security, embedded firmware, and web tools
 - 🤝 Open to project collaborations & open-source contributions <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" alt="Handshake" width="22" height="22" align="center" />
 - ⚡ **Self-Updating Profile:** Projects, codebase metrics, and activity below refresh **automatically every 6 hours** via GitHub Actions.
@@ -49,7 +49,7 @@
 <!-- START_FEATURED -->
 | Flagship Engineering | Systems & Tooling |
 | :--- | :--- |
-| ### 🔹 [Wifi_Hack](https://github.com/ruhul-amin-xxl/Wifi_Hack)<br/>WPS Attack Tool  A Python-based security tool for testing WPS-enabled Wi-Fi networks. Supports Pixie Dust attacks...<br/><br/>`Python` · ⭐ 3 · _Updated 2026-12-15_ | ### 🔹 [shielddns](https://github.com/ruhul-amin-xxl/shielddns)<br/>Zero-dependency single-binary DNS Ad Blocker, Privacy Shield & Real-Time Threat Firewall in pure Go (DoH/DoT, CNAME...<br/><br/>`Go` · _Updated 2026-12-17_ |
+| ### 🔹 [Wifi_Hack](https://github.com/ruhul-amin-xxl/Wifi_Hack)<br/>WPS Attack Tool  A Python-based security tool for testing WPS-enabled Wi-Fi networks. Supports Pixie Dust attacks...<br/><br/>`Python` · ⭐ 3 · _Updated 2026-12-15_ | ### 🔹 [shielddns](https://github.com/ruhul-amin-xxl/shielddns)<br/>Fast DNS ad-blocker with 425k+ auto-updating rules, Android/Windows/Linux/macOS, whole-home blocking. Zero-dependency...<br/><br/>`Go` · _Updated 2026-12-17_ |
 | ### 🔹 [customwifi-tenda-f6](https://github.com/ruhul-amin-xxl/customwifi-tenda-f6)<br/>CustomWiFi — Hardware-verified 748 KiB custom firmware & Android companion app for Tenda F6 (RTL8196E + RTL8192ER, 1 MiB...<br/><br/>`Kotlin` · _Updated 2026-12-16_ | ### 🔹 [sceneforge](https://github.com/ruhul-amin-xxl/sceneforge)<br/>Sentence-synced explainer videos in pure Python — 9 styles (Vox, stickman, neon, newspaper, gradient-pop, neon-pop…)...<br/><br/>`Python` · _Updated 2026-12-16_ |
 <!-- END_FEATURED -->
 
@@ -60,7 +60,7 @@
 <!-- START_PROJECTS -->
 | # | Project | Stack | Description | Updated |
 | :---: | :--- | :---: | :--- | :---: |
-| 1 | **[`shielddns`](https://github.com/ruhul-amin-xxl/shielddns)** | `Go` | Zero-dependency single-binary DNS Ad Blocker, Privacy Shield & Real-Time Threat Firewall in pure Go (DoH/DoT, CNAME... | `2026-12-17` |
+| 1 | **[`shielddns`](https://github.com/ruhul-amin-xxl/shielddns)** | `Go` | Fast DNS ad-blocker with 425k+ auto-updating rules, Android/Windows/Linux/macOS, whole-home blocking. Zero-dependency... | `2026-12-17` |
 | 2 | **[`customwifi-tenda-f6`](https://github.com/ruhul-amin-xxl/customwifi-tenda-f6)** | `Kotlin` | CustomWiFi — Hardware-verified 748 KiB custom firmware & Android companion app for Tenda F6 (RTL8196E + RTL8192ER, 1 MiB... | `2026-12-16` |
 | 3 | **[`sceneforge`](https://github.com/ruhul-amin-xxl/sceneforge)** | `Python` | Sentence-synced explainer videos in pure Python — 9 styles (Vox, stickman, neon, newspaper, gradient-pop, neon-pop…)... | `2026-12-16` |
 | 4 | **[`creator-forge-skills`](https://github.com/ruhul-amin-xxl/creator-forge-skills)** | `Shell` | Agent skills for faceless gaming YouTube creators — verdict-first Shorts, retention-first long videos, honest claims... | `2026-12-15` |
