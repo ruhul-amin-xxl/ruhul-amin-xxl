@@ -101,8 +101,8 @@
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Satellite%20Antenna.png" alt="Activity" width="28" height="28" /> Latest Public Activity
 
 <!-- START_ACTIVITY -->
-- ⚡ Pushed updates to **[`shielddns`](https://github.com/ruhul-amin-xxl/shielddns)** · _2026-12-17_
 - ⚡ Pushed updates to **[`CollectOSS`](https://github.com/ruhul-amin-xxl/CollectOSS)** · _2026-12-18_
+- ⚡ Pushed updates to **[`shielddns`](https://github.com/ruhul-amin-xxl/shielddns)** · _2026-12-17_
 - 🚀 Published release **[`v2.0.0`](https://github.com/ruhul-amin-xxl/shielddns/releases/tag/v2.0.0)** on **[`shielddns`](https://github.com/ruhul-amin-xxl/shielddns)** · _2026-12-17_
 - ⚡ Pushed updates to **[`OWASP-Hunting`](https://github.com/ruhul-amin-xxl/OWASP-Hunting)** · _2026-12-16_
 - ⚡ Pushed updates to **[`oda-canvas`](https://github.com/ruhul-amin-xxl/oda-canvas)** · _2026-12-16_
