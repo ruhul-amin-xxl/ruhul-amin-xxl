@@ -101,11 +101,12 @@
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Satellite%20Antenna.png" alt="Activity" width="28" height="28" /> Latest Public Activity
 
 <!-- START_ACTIVITY -->
+- ⚡ Pushed updates to **[`shielddns`](https://github.com/ruhul-amin-xxl/shielddns)** · _2026-12-23_
+- ⚡ Pushed updates to **[`wifite2`](https://github.com/ruhul-amin-xxl/wifite2)** · _2026-12-22_
+- ⚡ Pushed updates to **[`shamy-tarqim`](https://github.com/ruhul-amin-xxl/shamy-tarqim)** · _2026-12-23_
 - 🚀 Published release **[`v3.0.0`](https://github.com/ruhul-amin-xxl/shielddns/releases/tag/v3.0.0)** on **[`shielddns`](https://github.com/ruhul-amin-xxl/shielddns)** · _2026-12-23_
 - ⚡ Pushed updates to **[`marshmallow`](https://github.com/ruhul-amin-xxl/marshmallow)** · _2026-12-20_
 - ⚡ Pushed updates to **[`sqlmap`](https://github.com/ruhul-amin-xxl/sqlmap)** · _2026-12-20_
-- ⚡ Pushed updates to **[`creator-forge-skills`](https://github.com/ruhul-amin-xxl/creator-forge-skills)** · _2026-12-19_
-- ⚡ Pushed updates to **[`CollectOSS`](https://github.com/ruhul-amin-xxl/CollectOSS)** · _2026-12-18_
 <!-- END_ACTIVITY -->
 
 <p align="center">
