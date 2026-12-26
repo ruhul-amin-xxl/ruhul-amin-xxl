@@ -12,7 +12,6 @@
 
 > **💻+☕=`</>`**  
 > **Dedicated GNU/Linux enthusiast with a little coding experience.**  
-> **Committed with [@anila_ruhi_](https://www.instagram.com/anila_ruhi_/) 🤍✨**
 
 - 🔭 **Currently working on:** [**time-since-her**](https://github.com/ruhul-amin-xxl/time-since-her) — _Open-source software project by Ruhul Amin Bokshi._
 - 🐧 Based in **Bangladesh** · Building fast GNU/Linux, network security, embedded firmware, and web tools
