@@ -513,7 +513,6 @@ def build_readme(data: dict) -> tuple[str, int]:
 
 > **💻+☕=`</>`**  
 > **Dedicated GNU/Linux enthusiast with a little coding experience.**  
-> **Committed with [@anila_ruhi_](https://www.instagram.com/anila_ruhi_/) 🤍✨**
 
 {current_line}
 - 🐧 Based in **Bangladesh** · Building fast GNU/Linux, network security, embedded firmware, and web tools
