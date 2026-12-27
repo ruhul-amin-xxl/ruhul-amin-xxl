@@ -616,7 +616,7 @@ def build_readme(data: dict) -> tuple[str, int]:
 <!-- END_ACTIVITY -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:6366f1,100:10b981&height=110&section=footer" alt="Footer" />
+  <img src="./assets/footer.svg" alt="Footer" width="100%" />
 </p>
 """
     return readme, len(repos)
