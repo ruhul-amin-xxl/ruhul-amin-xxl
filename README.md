@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:6366f1,100:10b981&height=185&section=header&text=Ruhul%20Amin%20Bokshi&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=%F0%9F%92%BB%2B%E2%98%95%3D%3C%2F%3E%20%E2%80%A2%20Dedicated%20GNU%2FLinux%20Enthusiast%20%E2%80%A2%20Systems%20%26%20Web&descAlignY=58&descSize=16" alt="Ruhul Amin Bokshi Banner" />
+  <img src="./assets/banner.svg" alt="Ruhul Amin Bokshi Banner" width="100%" />
 </p>
 
 # Hi... I'm Ruhul Amin Bokshi (`روحول أمين بوكشي`) <img src="https://user-images.githubusercontent.com/72663882/171687151-bb31c996-c9d2-49c8-b593-734946893b23.gif" alt="waving hand" width="38" />
@@ -13,7 +13,7 @@
 > **💻+☕=`</>`**  
 > **Dedicated GNU/Linux enthusiast with a little coding experience.**  
 
-- 🔭 **Currently working on:** [**time-since-her**](https://github.com/ruhul-amin-xxl/time-since-her) — _Open-source software project by Ruhul Amin Bokshi._
+- 🔭 **Currently working on:** [**shielddns**](https://github.com/ruhul-amin-xxl/shielddns) — _Fast DNS ad-blocker with 425k+ auto-updating rules, Android/Windows/Linux/macOS, whole-home blocking. Zero-dependency..._
 - 🐧 Based in **Bangladesh** · Building fast GNU/Linux, network security, embedded firmware, and web tools
 - 👤 **Age:** 20 years old
 - 🤝 Open to project collaborations & open-source contributions <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" alt="Handshake" width="22" height="22" align="center" />
@@ -60,18 +60,17 @@
 <!-- START_PROJECTS -->
 | # | Project | Stack | Description | Updated |
 | :---: | :--- | :---: | :--- | :---: |
-| 1 | **[`time-since-her`](https://github.com/ruhul-amin-xxl/time-since-her)** | `HTML` | Open-source software project by Ruhul Amin Bokshi. | `2026-12-25` |
-| 2 | **[`shielddns`](https://github.com/ruhul-amin-xxl/shielddns)** | `HTML` | Fast DNS ad-blocker with 425k+ auto-updating rules, Android/Windows/Linux/macOS, whole-home blocking. Zero-dependency... | `2026-12-23` |
-| 3 | **[`creator-forge-skills`](https://github.com/ruhul-amin-xxl/creator-forge-skills)** | `Shell` | Agent skills for faceless gaming YouTube creators — verdict-first Shorts, retention-first long videos, honest claims... | `2026-12-19` |
-| 4 | **[`customwifi-tenda-f6`](https://github.com/ruhul-amin-xxl/customwifi-tenda-f6)** | `Kotlin` | CustomWiFi — Hardware-verified 748 KiB custom firmware & Android companion app for Tenda F6 (RTL8196E + RTL8192ER, 1 MiB... | `2026-12-16` |
-| 5 | **[`sceneforge`](https://github.com/ruhul-amin-xxl/sceneforge)** | `Python` | Sentence-synced explainer videos in pure Python — 9 styles (Vox, stickman, neon, newspaper, gradient-pop, neon-pop…)... | `2026-12-16` |
-| 6 | **[`pexels-video-downloader`](https://github.com/ruhul-amin-xxl/pexels-video-downloader)** | `Python` | Fast, resumable CLI to bulk-download Pexels stock videos by keyword. 4K/Full HD/HD/Max quality, never downloads a video... | `2026-12-15` |
-| 7 | **[`Wifi_Hack`](https://github.com/ruhul-amin-xxl/Wifi_Hack)** ⭐ `4` | `Python` | WPS Attack Tool  A Python-based security tool for testing WPS-enabled Wi-Fi networks. Supports Pixie Dust attacks... | `2026-12-15` |
-| 8 | **[`deface`](https://github.com/ruhul-amin-xxl/deface)** | `HTML` | Cyberpunk terminal-themed security awareness & showcase landing page. | `2026-10-19` |
-| 9 | **[`onyx-ubl`](https://github.com/ruhul-amin-xxl/onyx-ubl)** | `Multi` | Bootloader unlock & partition flashing utility toolkit for Android onyx devices. | `2026-07-26` |
-| 10 | **[`twrp_device_onyx`](https://github.com/ruhul-amin-xxl/twrp_device_onyx)** | `Makefile` | TWRP custom recovery device tree & kernel configuration for Xiaomi/POCO onyx Android hardware. | `2026-07-10` |
-| 11 | **[`portfolio`](https://github.com/ruhul-amin-xxl/portfolio)** ([Live ↗](https://ruhul-amin-xxl.github.io/portfolio/)) | `HTML` | Personal developer portfolio & interactive CV built with responsive HTML5, CSS3, and vanilla JavaScript. | `2026-05-02` |
-| 12 | **[`DUPLICATE-REMOVE`](https://github.com/ruhul-amin-xxl/DUPLICATE-REMOVE)** ⭐ `1` | `Python` | Fast Python utility to scan, deduplicate, and clean large text datasets and file lists. | `2024-01-08` |
+| 1 | **[`shielddns`](https://github.com/ruhul-amin-xxl/shielddns)** | `HTML` | Fast DNS ad-blocker with 425k+ auto-updating rules, Android/Windows/Linux/macOS, whole-home blocking. Zero-dependency... | `2026-12-23` |
+| 2 | **[`creator-forge-skills`](https://github.com/ruhul-amin-xxl/creator-forge-skills)** | `Shell` | Agent skills for faceless gaming YouTube creators — verdict-first Shorts, retention-first long videos, honest claims... | `2026-12-19` |
+| 3 | **[`customwifi-tenda-f6`](https://github.com/ruhul-amin-xxl/customwifi-tenda-f6)** | `Kotlin` | CustomWiFi — Hardware-verified 748 KiB custom firmware & Android companion app for Tenda F6 (RTL8196E + RTL8192ER, 1 MiB... | `2026-12-16` |
+| 4 | **[`sceneforge`](https://github.com/ruhul-amin-xxl/sceneforge)** | `Python` | Sentence-synced explainer videos in pure Python — 9 styles (Vox, stickman, neon, newspaper, gradient-pop, neon-pop…)... | `2026-12-16` |
+| 5 | **[`pexels-video-downloader`](https://github.com/ruhul-amin-xxl/pexels-video-downloader)** | `Python` | Fast, resumable CLI to bulk-download Pexels stock videos by keyword. 4K/Full HD/HD/Max quality, never downloads a video... | `2026-12-15` |
+| 6 | **[`Wifi_Hack`](https://github.com/ruhul-amin-xxl/Wifi_Hack)** ⭐ `4` | `Python` | WPS Attack Tool  A Python-based security tool for testing WPS-enabled Wi-Fi networks. Supports Pixie Dust attacks... | `2026-12-15` |
+| 7 | **[`deface`](https://github.com/ruhul-amin-xxl/deface)** | `HTML` | Cyberpunk terminal-themed security awareness & showcase landing page. | `2026-10-19` |
+| 8 | **[`onyx-ubl`](https://github.com/ruhul-amin-xxl/onyx-ubl)** | `Multi` | Bootloader unlock & partition flashing utility toolkit for Android onyx devices. | `2026-07-26` |
+| 9 | **[`twrp_device_onyx`](https://github.com/ruhul-amin-xxl/twrp_device_onyx)** | `Makefile` | TWRP custom recovery device tree & kernel configuration for Xiaomi/POCO onyx Android hardware. | `2026-07-10` |
+| 10 | **[`portfolio`](https://github.com/ruhul-amin-xxl/portfolio)** ([Live ↗](https://ruhul-amin-xxl.github.io/portfolio/)) | `HTML` | Personal developer portfolio & interactive CV built with responsive HTML5, CSS3, and vanilla JavaScript. | `2026-05-02` |
+| 11 | **[`DUPLICATE-REMOVE`](https://github.com/ruhul-amin-xxl/DUPLICATE-REMOVE)** ⭐ `1` | `Python` | Fast Python utility to scan, deduplicate, and clean large text datasets and file lists. | `2024-01-08` |
 <!-- END_PROJECTS -->
 
 ---
@@ -103,11 +102,11 @@
 
 <!-- START_ACTIVITY -->
 - ⚡ Pushed updates to **[`CollectOSS`](https://github.com/ruhul-amin-xxl/CollectOSS)** · _2026-12-26_
-- ⚡ Pushed updates to **[`time-since-her`](https://github.com/ruhul-amin-xxl/time-since-her)** · _2026-12-25_
 - ⚡ Pushed updates to **[`click`](https://github.com/ruhul-amin-xxl/click)** · _2026-12-24_
 - ⚡ Pushed updates to **[`CollectOSS`](https://github.com/ruhul-amin-xxl/CollectOSS)** · _2026-12-25_
 - ⚡ Pushed updates to **[`validators`](https://github.com/ruhul-amin-xxl/validators)** · _2026-12-24_
 - ⚡ Pushed updates to **[`shielddns`](https://github.com/ruhul-amin-xxl/shielddns)** · _2026-12-23_
+- ⚡ Pushed updates to **[`ai-support-agent`](https://github.com/ruhul-amin-xxl/ai-support-agent)** · _2026-12-23_
 <!-- END_ACTIVITY -->
 
 <p align="center">
