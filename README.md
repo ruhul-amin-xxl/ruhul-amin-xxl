@@ -15,6 +15,7 @@
 
 - 🔭 **Currently working on:** [**time-since-her**](https://github.com/ruhul-amin-xxl/time-since-her) — _Open-source software project by Ruhul Amin Bokshi._
 - 🐧 Based in **Bangladesh** · Building fast GNU/Linux, network security, embedded firmware, and web tools
+- 👤 **Age:** 20 years old
 - 🤝 Open to project collaborations & open-source contributions <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" alt="Handshake" width="22" height="22" align="center" />
 - ⚡ **Self-Updating Profile:** Projects, codebase metrics, and activity below refresh **automatically every 6 hours** via GitHub Actions.
 - 📫 **Connect with me:**
