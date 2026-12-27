@@ -16,6 +16,5 @@
 <animate attributeName="d" dur="20s" repeatCount="indefinite" keyTimes="0;0.333;0.667;1" calcmod="spline" keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1" begin="-10s" values="M0 0L 0 120Q 213.5 165 427 135T 854 145L 854 0 Z;M0 0L 0 135Q 213.5 105 427 105T 854 125L 854 0 Z;M0 0L 0 130Q 213.5 110 427 135T 854 150L 854 0 Z;M0 0L 0 120Q 213.5 165 427 135T 854 145L 854 0 Z"></animate>
 </path>
 </g>
-<text text-anchor="middle" dominant-baseline="middle" x="50%" y="35%" class="text" style="fill:#ffffff;">Ruhul Amin Bokshi</text>
-<text text-anchor="middle" dominant-baseline="middle" x="50%" y="58%" class="desc" style="fill:#ffffff;">💻+☕=&lt;/&gt; • Dedicated GNU/Linux Enthusiast • Systems &amp; Web</text>
+<text text-anchor="middle" dominant-baseline="middle" x="50%" y="50%" class="desc" style="fill:#ffffff;">💻+☕=&lt;/&gt; • Dedicated GNU/Linux Enthusiast • Systems &amp; Web</text>
 </svg>
