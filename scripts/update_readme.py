@@ -406,6 +406,30 @@ def format_recent_activity(events: list[dict]) -> list[str]:
     return lines
 
 
+def current_age() -> int | None:
+    """Age in years from the private BIRTHDATE env var (ISO date).
+
+    The value is supplied by GitHub Actions from an encrypted repository
+    secret, so the date itself never appears in this repo. Returns None
+    when the variable is missing or invalid, and the age line is omitted.
+    """
+    raw = os.environ.get("BIRTHDATE", "").strip()
+    if not raw:
+        return None
+    try:
+        born = dt.date.fromisoformat(raw)
+    except ValueError:
+        return None
+    try:
+        from zoneinfo import ZoneInfo
+
+        today = dt.datetime.now(ZoneInfo("Asia/Dhaka")).date()
+    except Exception:
+        today = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=6)).date()
+    age = today.year - born.year - ((today.month, today.day) < (born.month, born.day))
+    return age if 0 <= age <= 130 else None
+
+
 def build_readme(data: dict) -> tuple[str, int]:
     repos = [
         r for r in data["repos"]
@@ -422,6 +446,8 @@ def build_readme(data: dict) -> tuple[str, int]:
         cdesc = clean_description(current_repo)
         current_line = f"- 🔭 **Currently working on:** [**{cname}**]({curl}) — _{cdesc}_"
 
+    age = current_age()
+    age_line = f"- 👤 **Age:** {age} years old\n" if age is not None else ""
     # Top 4 flagship projects (prioritizing rich descriptions / stars / recency)
     featured = sorted(
         repos,
@@ -516,7 +542,7 @@ def build_readme(data: dict) -> tuple[str, int]:
 
 {current_line}
 - 🐧 Based in **Bangladesh** · Building fast GNU/Linux, network security, embedded firmware, and web tools
-- 🤝 Open to project collaborations & open-source contributions <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" alt="Handshake" width="22" height="22" align="center" />
+{age_line}- 🤝 Open to project collaborations & open-source contributions <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" alt="Handshake" width="22" height="22" align="center" />
 - ⚡ **Self-Updating Profile:** Projects, codebase metrics, and activity below refresh **automatically every 6 hours** via GitHub Actions.
 - 📫 **Connect with me:**
 
