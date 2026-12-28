@@ -49,7 +49,7 @@
 <!-- START_FEATURED -->
 | Flagship Engineering | Systems & Tooling |
 | :--- | :--- |
-| ### 🔹 [Wifi_Hack](https://github.com/ruhul-amin-xxl/Wifi_Hack)<br/>WPS Attack Tool  A Python-based security tool for testing WPS-enabled Wi-Fi networks. Supports Pixie Dust attacks...<br/><br/>`Python` · ⭐ 4 · _Updated 2026-12-15_ | ### 🔹 [termstyle-pro](https://github.com/ruhul-amin-xxl/termstyle-pro)<br/>Ultimate Termux styling: 91 themes, 20 offline fonts, menu UI, prompts, cursor and extra-keys<br/><br/>`Shell` · _Updated 2026-12-28_ |
+| ### 🔹 [Wifi_Hack](https://github.com/ruhul-amin-xxl/Wifi_Hack)<br/>WPS Attack Tool  A Python-based security tool for testing WPS-enabled Wi-Fi networks. Supports Pixie Dust attacks...<br/><br/>`Python` · ⭐ 4 · _Updated 2026-12-15_ | ### 🔹 [termstyle-pro](https://github.com/ruhul-amin-xxl/termstyle-pro)<br/>Ultimate Termux styling: 91 themes, 20 offline fonts, menu UI, prompts, cursor and extra-keys<br/><br/>`Python` · _Updated 2026-12-28_ |
 | ### 🔹 [shielddns](https://github.com/ruhul-amin-xxl/shielddns)<br/>Fast DNS ad-blocker with 425k+ auto-updating rules, Android/Windows/Linux/macOS, whole-home blocking. Zero-dependency...<br/><br/>`HTML` · _Updated 2026-12-28_ | ### 🔹 [creator-forge-skills](https://github.com/ruhul-amin-xxl/creator-forge-skills)<br/>Agent skills for faceless gaming YouTube creators — verdict-first Shorts, retention-first long videos, honest claims...<br/><br/>`Shell` · _Updated 2026-12-19_ |
 <!-- END_FEATURED -->
 
@@ -60,7 +60,7 @@
 <!-- START_PROJECTS -->
 | # | Project | Stack | Description | Updated |
 | :---: | :--- | :---: | :--- | :---: |
-| 1 | **[`termstyle-pro`](https://github.com/ruhul-amin-xxl/termstyle-pro)** | `Shell` | Ultimate Termux styling: 91 themes, 20 offline fonts, menu UI, prompts, cursor and extra-keys | `2026-12-28` |
+| 1 | **[`termstyle-pro`](https://github.com/ruhul-amin-xxl/termstyle-pro)** | `Python` | Ultimate Termux styling: 91 themes, 20 offline fonts, menu UI, prompts, cursor and extra-keys | `2026-12-28` |
 | 2 | **[`shielddns`](https://github.com/ruhul-amin-xxl/shielddns)** | `HTML` | Fast DNS ad-blocker with 425k+ auto-updating rules, Android/Windows/Linux/macOS, whole-home blocking. Zero-dependency... | `2026-12-28` |
 | 3 | **[`portfolio`](https://github.com/ruhul-amin-xxl/portfolio)** ([Live ↗](https://ruhul-amin-xxl.github.io/portfolio/)) | `CSS` | Personal developer portfolio & interactive CV built with responsive HTML5, CSS3, and vanilla JavaScript. | `2026-12-27` |
 | 4 | **[`creator-forge-skills`](https://github.com/ruhul-amin-xxl/creator-forge-skills)** | `Shell` | Agent skills for faceless gaming YouTube creators — verdict-first Shorts, retention-first long videos, honest claims... | `2026-12-19` |
@@ -102,12 +102,12 @@
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Satellite%20Antenna.png" alt="Activity" width="28" height="28" /> Latest Public Activity
 
 <!-- START_ACTIVITY -->
+- ⚡ Pushed updates to **[`portfolio`](https://github.com/ruhul-amin-xxl/portfolio)** · _2026-12-27_
 - ⚡ Pushed updates to **[`CollectOSS`](https://github.com/ruhul-amin-xxl/CollectOSS)** · _2026-12-26_
 - ⚡ Pushed updates to **[`click`](https://github.com/ruhul-amin-xxl/click)** · _2026-12-24_
 - ⚡ Pushed updates to **[`CollectOSS`](https://github.com/ruhul-amin-xxl/CollectOSS)** · _2026-12-25_
 - ⚡ Pushed updates to **[`validators`](https://github.com/ruhul-amin-xxl/validators)** · _2026-12-24_
 - ⚡ Pushed updates to **[`shielddns`](https://github.com/ruhul-amin-xxl/shielddns)** · _2026-12-23_
-- ⚡ Pushed updates to **[`ai-support-agent`](https://github.com/ruhul-amin-xxl/ai-support-agent)** · _2026-12-23_
 <!-- END_ACTIVITY -->
 
 <p align="center">
