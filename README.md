@@ -2,7 +2,7 @@
   <img src="./assets/banner.svg?v=2" alt="Ruhul Amin Bokshi Banner" width="100%" />
 </p>
 
-# Hi... I'm Ruhul Amin Bokshi <img src="https://user-images.githubusercontent.com/72663882/171687151-bb31c996-c9d2-49c8-b593-734946893b23.gif" alt="waving hand" width="38" />
+# Hi... I'm Ruhul Amin Bokshi (`روحول أمين بوكشي`) <img src="https://user-images.githubusercontent.com/72663882/171687151-bb31c996-c9d2-49c8-b593-734946893b23.gif" alt="waving hand" width="38" />
 
 <p align="left">
   <a href="https://github.com/ruhul-amin-xxl">
