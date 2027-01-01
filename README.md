@@ -13,7 +13,7 @@
 > **💻+☕=`</>`**  
 > **Dedicated GNU/Linux enthusiast with a little coding experience.**  
 
-- 🔭 **Currently working on:** [**pexels-video-downloader**](https://github.com/ruhul-amin-xxl/pexels-video-downloader) — _Fast, resumable CLI to bulk-download Pexels stock videos by keyword. 4K/Full HD/HD/Max quality, never downloads a video..._
+- 🔭 **Currently working on:** [**customwifi-tenda-f6**](https://github.com/ruhul-amin-xxl/customwifi-tenda-f6) — _CustomWiFi — Hardware-verified 748 KiB custom firmware & Android companion app for Tenda F6 (RTL8196E + RTL8192ER, 1 MiB..._
 - 🐧 Based in **Bangladesh** · Building fast GNU/Linux, network security, embedded firmware, and web tools
 - 👤 **Age:** 20 years old
 - 🤝 Open to project collaborations & open-source contributions <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" alt="Handshake" width="22" height="22" align="center" />
@@ -49,8 +49,8 @@
 <!-- START_FEATURED -->
 | Flagship Engineering | Systems & Tooling |
 | :--- | :--- |
-| ### 🔹 [Wifi_Hack](https://github.com/ruhul-amin-xxl/Wifi_Hack)<br/>WPS Attack Tool  A Python-based security tool for testing WPS-enabled Wi-Fi networks. Supports Pixie Dust attacks...<br/><br/>`Python` · ⭐ 4 · _Updated 2026-12-15_ | ### 🔹 [pexels-video-downloader](https://github.com/ruhul-amin-xxl/pexels-video-downloader)<br/>Fast, resumable CLI to bulk-download Pexels stock videos by keyword. 4K/Full HD/HD/Max quality, never downloads a video...<br/><br/>`Python` · _Updated 2026-12-29_ |
-| ### 🔹 [shielddns](https://github.com/ruhul-amin-xxl/shielddns)<br/>Fast DNS ad-blocker with 425k+ auto-updating rules, Android/Windows/Linux/macOS, whole-home blocking. Zero-dependency...<br/><br/>`HTML` · _Updated 2026-12-29_ | ### 🔹 [termstyle-pro](https://github.com/ruhul-amin-xxl/termstyle-pro)<br/>Ultimate Termux styling: 91 themes, 20 offline fonts, menu UI, prompts, cursor and extra-keys<br/><br/>`Python` · _Updated 2026-12-29_ |
+| ### 🔹 [Wifi_Hack](https://github.com/ruhul-amin-xxl/Wifi_Hack)<br/>WPS Attack Tool  A Python-based security tool for testing WPS-enabled Wi-Fi networks. Supports Pixie Dust attacks...<br/><br/>`Python` · ⭐ 4 · _Updated 2026-12-15_ | ### 🔹 [customwifi-tenda-f6](https://github.com/ruhul-amin-xxl/customwifi-tenda-f6)<br/>CustomWiFi — Hardware-verified 748 KiB custom firmware & Android companion app for Tenda F6 (RTL8196E + RTL8192ER, 1 MiB...<br/><br/>`Kotlin` · _Updated 2027-01-01_ |
+| ### 🔹 [pexels-video-downloader](https://github.com/ruhul-amin-xxl/pexels-video-downloader)<br/>Fast, resumable CLI to bulk-download Pexels stock videos by keyword. 4K/Full HD/HD/Max quality, never downloads a video...<br/><br/>`Python` · _Updated 2026-12-29_ | ### 🔹 [shielddns](https://github.com/ruhul-amin-xxl/shielddns)<br/>Fast DNS ad-blocker with 425k+ auto-updating rules, Android/Windows/Linux/macOS, whole-home blocking. Zero-dependency...<br/><br/>`HTML` · _Updated 2026-12-29_ |
 <!-- END_FEATURED -->
 
 ---
@@ -60,10 +60,10 @@
 <!-- START_PROJECTS -->
 | # | Project | Stack | Description | Updated |
 | :---: | :--- | :---: | :--- | :---: |
-| 1 | **[`pexels-video-downloader`](https://github.com/ruhul-amin-xxl/pexels-video-downloader)** | `Python` | Fast, resumable CLI to bulk-download Pexels stock videos by keyword. 4K/Full HD/HD/Max quality, never downloads a video... | `2026-12-29` |
-| 2 | **[`shielddns`](https://github.com/ruhul-amin-xxl/shielddns)** | `HTML` | Fast DNS ad-blocker with 425k+ auto-updating rules, Android/Windows/Linux/macOS, whole-home blocking. Zero-dependency... | `2026-12-29` |
-| 3 | **[`termstyle-pro`](https://github.com/ruhul-amin-xxl/termstyle-pro)** | `Python` | Ultimate Termux styling: 91 themes, 20 offline fonts, menu UI, prompts, cursor and extra-keys | `2026-12-29` |
-| 4 | **[`customwifi-tenda-f6`](https://github.com/ruhul-amin-xxl/customwifi-tenda-f6)** | `Kotlin` | CustomWiFi — Hardware-verified 748 KiB custom firmware & Android companion app for Tenda F6 (RTL8196E + RTL8192ER, 1 MiB... | `2026-12-28` |
+| 1 | **[`customwifi-tenda-f6`](https://github.com/ruhul-amin-xxl/customwifi-tenda-f6)** | `Kotlin` | CustomWiFi — Hardware-verified 748 KiB custom firmware & Android companion app for Tenda F6 (RTL8196E + RTL8192ER, 1 MiB... | `2027-01-01` |
+| 2 | **[`pexels-video-downloader`](https://github.com/ruhul-amin-xxl/pexels-video-downloader)** | `Python` | Fast, resumable CLI to bulk-download Pexels stock videos by keyword. 4K/Full HD/HD/Max quality, never downloads a video... | `2026-12-29` |
+| 3 | **[`shielddns`](https://github.com/ruhul-amin-xxl/shielddns)** | `HTML` | Fast DNS ad-blocker with 425k+ auto-updating rules, Android/Windows/Linux/macOS, whole-home blocking. Zero-dependency... | `2026-12-29` |
+| 4 | **[`termstyle-pro`](https://github.com/ruhul-amin-xxl/termstyle-pro)** | `Python` | Ultimate Termux styling: 91 themes, 20 offline fonts, menu UI, prompts, cursor and extra-keys | `2026-12-29` |
 | 5 | **[`portfolio`](https://github.com/ruhul-amin-xxl/portfolio)** ([Live ↗](https://ruhul-amin-xxl.github.io/portfolio/)) | `CSS` | Personal developer portfolio & interactive CV built with responsive HTML5, CSS3, and vanilla JavaScript. | `2026-12-27` |
 | 6 | **[`creator-forge-skills`](https://github.com/ruhul-amin-xxl/creator-forge-skills)** | `Shell` | Agent skills for faceless gaming YouTube creators — verdict-first Shorts, retention-first long videos, honest claims... | `2026-12-19` |
 | 7 | **[`sceneforge`](https://github.com/ruhul-amin-xxl/sceneforge)** | `Python` | Sentence-synced explainer videos in pure Python — 9 styles (Vox, stickman, neon, newspaper, gradient-pop, neon-pop…)... | `2026-12-16` |
@@ -102,12 +102,12 @@
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Satellite%20Antenna.png" alt="Activity" width="28" height="28" /> Latest Public Activity
 
 <!-- START_ACTIVITY -->
+- 🚀 Published release **[`v4.0.0`](https://github.com/ruhul-amin-xxl/customwifi-tenda-f6/releases/tag/v4.0.0)** on **[`customwifi-tenda-f6`](https://github.com/ruhul-amin-xxl/customwifi-tenda-f6)** · _2027-01-01_
 - ⚡ Pushed updates to **[`pygraphistry`](https://github.com/ruhul-amin-xxl/pygraphistry)** · _2026-12-30_
 - ⚡ Pushed updates to **[`pygraphistry`](https://github.com/ruhul-amin-xxl/pygraphistry)** · _2026-12-29_
 - ⚡ Pushed updates to **[`termstyle-pro`](https://github.com/ruhul-amin-xxl/termstyle-pro)** · _2026-12-29_
 - ⚡ Pushed updates to **[`validators`](https://github.com/ruhul-amin-xxl/validators)** · _2026-12-29_
 - ⚡ Pushed updates to **[`customwifi-tenda-f6`](https://github.com/ruhul-amin-xxl/customwifi-tenda-f6)** · _2026-12-28_
-- ⚡ Pushed updates to **[`python-frozendict`](https://github.com/ruhul-amin-xxl/python-frozendict)** · _2026-12-28_
 <!-- END_ACTIVITY -->
 
 <p align="center">
